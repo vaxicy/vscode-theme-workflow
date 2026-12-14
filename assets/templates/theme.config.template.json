@@ -1,0 +1,67 @@
+{
+  "name": "example-theme",
+  "slug": "example",
+  "displayName": "Example Theme",
+  "description": "A short description for package.json.",
+  "workName": "example-demo",
+  "repo": "https://github.com/vaxicy/example-theme",
+  "publisher": "lilinhuang",
+  "version": "1.0.0",
+  "license": "Non-Commercial License",
+  "sourceImages": [],
+  "variantCount": 1,
+  "variants": [
+    {
+      "slug": "example-light",
+      "label": "Example Theme Light",
+      "dark": false,
+      "bg": "#F7F4EE",
+      "chrome": "#E8E2D8",
+      "chrome_inactive": "#DED8CE",
+      "sidebar": "#F0EAE1",
+      "sidebar_hdr": "#E4DDD2",
+      "panel": "#FAF7F2",
+      "tabs": "#E6DFD4",
+      "activity": "#E6DFD4",
+      "fg": "#302C27",
+      "fg_dim": "#6E685E",
+      "fg_faint": "#A49D91",
+      "border": "#D4CCBF",
+      "hover": "#E8E2D8",
+      "sel": "#DDE4DA",
+      "sel_inactive": "#EDE8DF",
+      "line_hl": "#FCFAF6",
+      "line_hl_border": "#DED6C9",
+      "accent": "#7A8B76",
+      "accent_hi": "#63735F",
+      "accent_lo": "#95A491",
+      "accent_fg": "#F8FCF6",
+      "widget": "#FBF9F4",
+      "widget_border": "#D4CCBF",
+      "input": "#FDFBF7"
+    }
+  ],
+  "collision": {
+    "enabled": true,
+    "threshold": 0.04,
+    "keys": [
+      "editor.background",
+      "titleBar.activeBackground",
+      "sideBar.background",
+      "statusBar.background",
+      "button.background",
+      "activityBar.background"
+    ]
+  },
+  "logo": {
+    "selected": "01",
+    "candidateDir": "assets/logo-candidates"
+  },
+  "galleryBanner": {
+    "color": "#302C27",
+    "theme": "dark"
+  },
+  "vsix": {
+    "out": "../example-theme-1.0.0.vsix"
+  }
+}

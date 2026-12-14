@@ -1,0 +1,7 @@
+.codebuddy/**
+.gitignore
+scripts/**
+.tmp/**
+**/__pycache__/**
+*.vsix
+assets/logo-candidates/**
